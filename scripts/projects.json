@@ -1,533 +1,546 @@
 [
- {
-  "repo": "mr-un-momento-unico",
-  "title": "Un momento único",
-  "tagline": "Dos samuráis, un duelo y todo lo que los condujo hasta él.",
-  "accent": "#b3202a",
-  "art": "assets/art/brand/cover.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.45
-  ]
- },
- {
-  "repo": "mr-cuentos-de-animas",
-  "title": "Cuentos de Ánimas",
-  "tagline": "Una caja de relatos malditos: cartas sobre madera y piedras de Espíritu.",
-  "accent": "#e39a45",
-  "art": "assets/branding/cover.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-bruja",
-  "title": "Bruja",
-  "tagline": "Una vieja bruja, una heredera por encontrar y cinco velas que se apagan.",
-  "accent": "#9a4f86",
-  "art": "assets/art/brand/cover.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-nosotras-las-brujas",
-  "title": "Nosotras, las brujas",
-  "tagline": "Siete horas de oración, una Jueza y la sospecha entre Hermanas.",
-  "accent": "#a02a48",
-  "art": "assets/portadas/portada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.4
-  ]
- },
- {
-  "repo": "brindlewood-bay-foundry",
-  "title": "Brindlewood Bay",
-  "tagline": "El club de las Expertas del Crimen, en castellano.",
-  "accent": "#d98fa8",
-  "art": "docs/cover.jpg",
-  "mode": "right",
-  "focus": [
-   0.5,
-   0.4
-  ]
- },
- {
-  "repo": "trueque-noir",
-  "title": "Trueque Noir",
-  "tagline": "Investigación noir inspirada en Balada triste de la ciudad.",
-  "accent": "#c9a35c",
-  "art": "assets/scenes/noir.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "ocho-lanzas",
-  "title": "Ocho Lanzas",
-  "tagline": "El mundo visible es solamente una parte de lo que existe.",
-  "accent": "#b3262a",
-  "art": "assets/images/scenes/01-shimokawa-llegada.png",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "grimwild-es",
-  "title": "Grimwild en castellano",
-  "tagline": "Traducción no oficial para Foundry VTT.",
-  "accent": "#d8a657",
-  "art": "assets/grimwild-system-splash.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.4
-  ]
- },
- {
-  "repo": "ruido-blanco",
-  "title": "Ruido Blanco",
-  "tagline": "Las pistas son reales. Su significado, interpretable.",
-  "accent": "#d8a657",
-  "art": "docs/img/banner.png",
-  "mode": "right",
-  "crop": [
-   0.52,
-   0,
-   1,
-   1
-  ]
- },
- {
-  "repo": "cuervos-de-asgard-mc",
-  "title": "Cuervos de Asgard MC",
-  "tagline": "Clubes moteros, comunidad, dones y motos.",
-  "accent": "#c0392b",
-  "art": "assets/ui/system-cover.png",
-  "mode": "right",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "camc-persecuciones",
-  "title": "CAMC Persecuciones",
-  "tagline": "Control visual de persecuciones para Cuervos de Asgard MC.",
-  "accent": "#e8743b",
-  "art": "docs/img/banner.png",
-  "crop": [
-   0.46,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.46
- },
- {
-  "repo": "mr-entre-ruinas",
-  "title": "Entre Ruinas",
-  "tagline": "Sobrevivir no es lo mismo que seguir adelante.",
-  "accent": "#d8a31f",
-  "art": "docs/img/banner.png",
-  "crop": [
-   0.45,
-   0,
-   1,
-   1
-  ],
-  "mode": "right"
- },
- {
-  "repo": "mr-story-night",
-  "title": "Story Night",
-  "tagline": "Una mesa sin director para jugar a Follow.",
-  "accent": "#7b5fd0",
-  "art": "assets/art/story-room-cover.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-telegram",
-  "title": "M.R.- Telegram",
-  "tagline": "Mensajería privada para cualquier sistema.",
-  "accent": "#1fa67a",
-  "art": "docs/img/banner.png",
-  "crop": [
-   0.55,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.46
- },
- {
-  "repo": "mr-token-stage",
-  "title": "MR Token Stage",
-  "tagline": "Escala, halo y dirección de tokens en vivo.",
-  "accent": "#4ac0e8",
-  "art": "docs/img/banner.png",
-  "crop": [
-   0.5,
-   0,
-   1,
-   1
-  ],
-  "mode": "right"
- },
- {
-  "repo": "mr-standee-portrait",
-  "title": "MR- Standee Portrait",
-  "tagline": "El retrato de cada personaje, de cuerpo entero, junto a su ficha.",
-  "accent": "#4a63c8",
-  "art": "docs/img/banner.png",
-  "crop": [
-   0.55,
-   0,
-   1,
-   1
-  ],
-  "mode": "right"
- },
- {
-  "repo": "mr-la-ultima-emision",
-  "title": "La Última Emisión",
-  "tagline": "Una emisora de radio interactiva para cualquier sistema.",
-  "accent": "#e8b04a",
-  "art": "docs/img/consola.png",
-  "mode": "right",
-  "region": 0.46
- },
- {
-  "repo": "imserso-to-the-limit",
-  "title": "IMSERSO to the limit",
-  "tagline": "Fichas, yayopoints, achaques y el panel del Sr. Ministro.",
-  "accent": "#e07a2f",
-  "art": "docs/img/ministro.jpg",
-  "mode": "right",
-  "region": 0.46
- },
- {
-  "repo": "los-abuelos-de-la-justicia",
-  "title": "Los Abuelos de la Justicia",
-  "tagline": "Una aventura para IMSERSO to the limit.",
-  "accent": "#e07a2f",
-  "art": "assets/cover/Los_Abuelos_de_la_Justicia.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.82
-  ]
- },
- {
-  "repo": "ysystem3-srd",
-  "title": "Ysystem3 SRD",
-  "tagline": "Fichas, tiradas, combate, pánico y persecuciones.",
-  "accent": "#d1a21c",
-  "art": "assets/cover-srd-actualizado.png",
-  "mode": "right",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "eterno-azul-foundry",
-  "title": "Eterno Azul",
-  "tagline": "Aventura y navegación celeste para Foundry VTT.",
-  "accent": "#3a8fd8",
-  "art": "assets/ea-github-hero.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mausritter-damage-helper",
-  "title": "Mausritter Damage Helper",
-  "tagline": "Daño, armadura, críticos y usos sin hoja de cálculo.",
-  "accent": "#8fbf4a",
-  "art": "assets/cover.png",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mausritter-wdip",
-  "title": "Mausritter · We Deal in Pips",
-  "tagline": "Western ratonil, armas de fuego y Plomo.",
-  "accent": "#d9893a",
-  "art": "assets/wdip-cover.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-tahures",
-  "title": "Tahúres",
-  "tagline": "Juegos de dados de taberna para Foundry: farolea, duda y te juegas el bote.",
-  "accent": "#c58a2b",
-  "art": "assets/skins/garito/brand/banner.webp",
-  "mode": "full",
-  "focus": [
-   0.7,
-   0.5
-  ]
- },
- {
-  "repo": "Sensa_Fine",
-  "title": "Sensa Fine",
-  "tagline": "Una aventura para Mosh, con paquetizado de lujo.",
-  "accent": "#b24a6a"
- },
- {
-  "repo": "mr-trono-de-la-sed",
-  "title": "El Trono de la Sed",
-  "tagline": "Horror gótico para Legend in the Mist: manual de 74 páginas y barra del Narrador.",
-  "accent": "#9c2233",
-  "art": "assets/emblems/portada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.4
-  ]
- },
- {
-  "repo": "mr-nadir",
-  "title": "Nádir",
-  "tagline": "Sangre bajo el hielo: horror industrial y rescate para Mothership 1e.",
-  "accent": "#4aa3c7",
-  "art": "assets/art/fig-portada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.4
-  ]
- },
- {
-  "repo": "mr-eidolon",
-  "title": "EIDOLON",
-  "tagline": "Nadie recuerda morir: horror científico para Mothership 1e, en castellano e inglés.",
-  "accent": "#b8382a",
-  "art": "assets/art/i_portada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.45
-  ]
- },
- {
-  "repo": "mr-ultimo-descenso",
-  "title": "El Último Descenso",
-  "tagline": "No todas las profundidades pertenecen al mar: horror científico abisal para Mothership 1e.",
-  "accent": "#3fb0ac",
-  "art": "assets/scenes/e01.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.45
-  ]
- },
- {
-  "repo": "mr-mothership-es",
-  "title": "Mothership en español",
-  "tagline": "El sistema MoSh de Foundry, completo en español de España.",
-  "accent": "#78e696",
-  "art": "docs/img/banner.webp",
-  "crop": [
-   0.45,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-litm-es",
-  "title": "Legend in the Mist en español",
-  "tagline": "El sistema oficial de Foundry, revisado y traducido al español de España.",
-  "accent": "#d6b26e",
-  "art": "docs/img/banner.webp",
-  "crop": [
-   0.42,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-pizarra",
-  "title": "Pizarra",
-  "tagline": "Pizarra de investigación colaborativa: corcho, hilos y diarios colgados.",
-  "accent": "#c98b4a",
-  "art": "docs/img/banner.webp",
-  "crop": [
-   0.4,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "party-corner-portraits-plus",
-  "title": "Party Corner Portraits +",
-  "tagline": "Retratos del grupo: vista ampliada, estudio de aspecto, vídeo y GIF.",
-  "accent": "#5f9ea0",
-  "art": "docs/img/hero.png",
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-kit-desguazador",
-  "title": "Kit del Desguazador",
-  "tagline": "Shipbreakers Toolkit de Mothership en castellano: naves, averías y combate naval.",
-  "accent": "#d94a3d",
-  "art": "docs/img/banner.webp",
-  "crop": [
-   0.5,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-mentira-cochina",
-  "title": "¡Mentira Cochina!",
-  "tagline": "Un día en Villa Pingüino en que todas las mentiras se vuelven verdad. Aventura y sistema al estilo shōnen de 1995.",
-  "accent": "#e2172e",
-  "art": "assets/laminas/pdf-acto2.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-wages-of-sin",
-  "title": "Wages of Sin",
-  "tagline": "Las 100 órdenes de busca, 10 cazarrecompensas y la Luna Carcelaria para Mothership 1e, en español.",
-  "accent": "#c0392b",
-  "art": "docs/img/banner.webp",
-  "crop": [
-   0.6,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-wicked-ones-es",
-  "title": "Wicked Ones: Campaña y mejoras",
-  "tagline": "«El Valle Silencioso», hojas sin cajas, creador de monstruos, asistente para el DJ y dados propios.",
-  "accent": "#e0883a",
-  "art": "assets/escenas/esc-portada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-doncella-escarcha",
-  "title": "La Rima de la Doncella",
-  "tagline": "Valle del Viento Helado convertido a Legend in the Mist: héroes, Diez Ciudades y desafíos ilustrados.",
-  "accent": "#6fb7d6",
-  "art": "assets/scenes/bryn-shander-la-villa-amurallada.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.45
-  ]
- },
- {
-  "repo": "mr-chronicle",
-  "title": "Chronicle",
-  "tagline": "Tu partida. Todas sus voces. Graba tus sesiones como podcast multipista y transcríbelas.",
-  "accent": "#d23c3c",
-  "art": "docs/imagenes/portada.png",
-  "crop": [
-   0.5,
-   0,
-   1,
-   1
-  ],
-  "mode": "right",
-  "region": 0.6,
-  "focus": [
-   0.5,
-   0.5
-  ]
- },
- {
-  "repo": "mr-5e-to-litm",
-  "title": "Conversor 5e a Legend in the Mist",
-  "tagline": "Convierte personajes de D&D 5e en héroes de Legend in the Mist, de forma asistida (beta).",
-  "accent": "#d6b26e"
- },
- {
-  "repo": "mr-agua-va",
-  "title": "¡Agua Va!",
-  "tagline": "Un día de verano en Nerima: agua fría, animal; agua caliente, persona. Doble forma, Carteles de Madera y ¡PELEA! estilo recreativa.",
-  "accent": "#12a5d6",
-  "art": "assets/laminas/pdf-acto2.webp",
-  "mode": "full",
-  "focus": [
-   0.5,
-   0.5
-  ]
- }
+  {
+    "repo": "mr-un-momento-unico",
+    "title": "Un momento único",
+    "tagline": "Dos samuráis, un duelo y todo lo que los condujo hasta él.",
+    "accent": "#b3202a",
+    "art": "assets/art/brand/cover.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "repo": "mr-cuentos-de-animas",
+    "title": "Cuentos de Ánimas",
+    "tagline": "Una caja de relatos malditos: cartas sobre madera y piedras de Espíritu.",
+    "accent": "#e39a45",
+    "art": "assets/branding/cover.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-bruja",
+    "title": "Bruja",
+    "tagline": "Una vieja bruja, una heredera por encontrar y cinco velas que se apagan.",
+    "accent": "#9a4f86",
+    "art": "assets/art/brand/cover.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-nosotras-las-brujas",
+    "title": "Nosotras, las brujas",
+    "tagline": "Siete horas de oración, una Jueza y la sospecha entre Hermanas.",
+    "accent": "#a02a48",
+    "art": "assets/portadas/portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "repo": "brindlewood-bay-foundry",
+    "title": "Brindlewood Bay",
+    "tagline": "El club de las Expertas del Crimen, en castellano.",
+    "accent": "#d98fa8",
+    "art": "docs/cover.jpg",
+    "mode": "right",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "repo": "trueque-noir",
+    "title": "Trueque Noir",
+    "tagline": "Investigación noir inspirada en Balada triste de la ciudad.",
+    "accent": "#c9a35c",
+    "art": "assets/scenes/noir.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "ocho-lanzas",
+    "title": "Ocho Lanzas",
+    "tagline": "El mundo visible es solamente una parte de lo que existe.",
+    "accent": "#b3262a",
+    "art": "assets/images/scenes/01-shimokawa-llegada.png",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "grimwild-es",
+    "title": "Grimwild en castellano",
+    "tagline": "Traducción no oficial para Foundry VTT.",
+    "accent": "#d8a657",
+    "art": "assets/grimwild-system-splash.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "repo": "ruido-blanco",
+    "title": "Ruido Blanco",
+    "tagline": "Las pistas son reales. Su significado, interpretable.",
+    "accent": "#d8a657",
+    "art": "docs/img/banner.png",
+    "mode": "right",
+    "crop": [
+      0.52,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "repo": "cuervos-de-asgard-mc",
+    "title": "Cuervos de Asgard MC",
+    "tagline": "Clubes moteros, comunidad, dones y motos.",
+    "accent": "#c0392b",
+    "art": "assets/ui/system-cover.png",
+    "mode": "right",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "camc-persecuciones",
+    "title": "CAMC Persecuciones",
+    "tagline": "Control visual de persecuciones para Cuervos de Asgard MC.",
+    "accent": "#e8743b",
+    "art": "docs/img/banner.png",
+    "crop": [
+      0.46,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.46
+  },
+  {
+    "repo": "mr-entre-ruinas",
+    "title": "Entre Ruinas",
+    "tagline": "Sobrevivir no es lo mismo que seguir adelante.",
+    "accent": "#d8a31f",
+    "art": "docs/img/banner.png",
+    "crop": [
+      0.45,
+      0,
+      1,
+      1
+    ],
+    "mode": "right"
+  },
+  {
+    "repo": "mr-story-night",
+    "title": "Story Night",
+    "tagline": "Una mesa sin director para jugar a Follow.",
+    "accent": "#7b5fd0",
+    "art": "assets/art/story-room-cover.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-telegram",
+    "title": "M.R.- Telegram",
+    "tagline": "Mensajería privada para cualquier sistema.",
+    "accent": "#1fa67a",
+    "art": "docs/img/banner.png",
+    "crop": [
+      0.55,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.46
+  },
+  {
+    "repo": "mr-token-stage",
+    "title": "MR Token Stage",
+    "tagline": "Escala, halo y dirección de tokens en vivo.",
+    "accent": "#4ac0e8",
+    "art": "docs/img/banner.png",
+    "crop": [
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "mode": "right"
+  },
+  {
+    "repo": "mr-standee-portrait",
+    "title": "MR- Standee Portrait",
+    "tagline": "El retrato de cada personaje, de cuerpo entero, junto a su ficha.",
+    "accent": "#4a63c8",
+    "art": "docs/img/banner.png",
+    "crop": [
+      0.55,
+      0,
+      1,
+      1
+    ],
+    "mode": "right"
+  },
+  {
+    "repo": "mr-la-ultima-emision",
+    "title": "La Última Emisión",
+    "tagline": "Una emisora de radio interactiva para cualquier sistema.",
+    "accent": "#e8b04a",
+    "art": "docs/img/consola.png",
+    "mode": "right",
+    "region": 0.46
+  },
+  {
+    "repo": "imserso-to-the-limit",
+    "title": "IMSERSO to the limit",
+    "tagline": "Fichas, yayopoints, achaques y el panel del Sr. Ministro.",
+    "accent": "#e07a2f",
+    "art": "docs/img/ministro.jpg",
+    "mode": "right",
+    "region": 0.46
+  },
+  {
+    "repo": "los-abuelos-de-la-justicia",
+    "title": "Los Abuelos de la Justicia",
+    "tagline": "Una aventura para IMSERSO to the limit.",
+    "accent": "#e07a2f",
+    "art": "assets/cover/Los_Abuelos_de_la_Justicia.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.82
+    ]
+  },
+  {
+    "repo": "ysystem3-srd",
+    "title": "Ysystem3 SRD",
+    "tagline": "Fichas, tiradas, combate, pánico y persecuciones.",
+    "accent": "#d1a21c",
+    "art": "assets/cover-srd-actualizado.png",
+    "mode": "right",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "eterno-azul-foundry",
+    "title": "Eterno Azul",
+    "tagline": "Aventura y navegación celeste para Foundry VTT.",
+    "accent": "#3a8fd8",
+    "art": "assets/ea-github-hero.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mausritter-damage-helper",
+    "title": "Mausritter Damage Helper",
+    "tagline": "Daño, armadura, críticos y usos sin hoja de cálculo.",
+    "accent": "#8fbf4a",
+    "art": "assets/cover.png",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mausritter-wdip",
+    "title": "Mausritter · We Deal in Pips",
+    "tagline": "Western ratonil, armas de fuego y Plomo.",
+    "accent": "#d9893a",
+    "art": "assets/wdip-cover.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-tahures",
+    "title": "Tahúres",
+    "tagline": "Juegos de dados de taberna para Foundry: farolea, duda y te juegas el bote.",
+    "accent": "#c58a2b",
+    "art": "assets/skins/garito/brand/banner.webp",
+    "mode": "full",
+    "focus": [
+      0.7,
+      0.5
+    ]
+  },
+  {
+    "repo": "Sensa_Fine",
+    "title": "Sensa Fine",
+    "tagline": "Una aventura para Mosh, con paquetizado de lujo.",
+    "accent": "#b24a6a"
+  },
+  {
+    "repo": "mr-trono-de-la-sed",
+    "title": "El Trono de la Sed",
+    "tagline": "Horror gótico para Legend in the Mist: manual de 74 páginas y barra del Narrador.",
+    "accent": "#9c2233",
+    "art": "assets/emblems/portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "repo": "mr-nadir",
+    "title": "Nádir",
+    "tagline": "Sangre bajo el hielo: horror industrial y rescate para Mothership 1e.",
+    "accent": "#4aa3c7",
+    "art": "assets/art/fig-portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "repo": "mr-eidolon",
+    "title": "EIDOLON",
+    "tagline": "Nadie recuerda morir: horror científico para Mothership 1e, en castellano e inglés.",
+    "accent": "#b8382a",
+    "art": "assets/art/i_portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "repo": "mr-ultimo-descenso",
+    "title": "El Último Descenso",
+    "tagline": "No todas las profundidades pertenecen al mar: horror científico abisal para Mothership 1e.",
+    "accent": "#3fb0ac",
+    "art": "assets/scenes/e01.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "repo": "mr-mothership-es",
+    "title": "Mothership en español",
+    "tagline": "El sistema MoSh de Foundry, completo en español de España.",
+    "accent": "#78e696",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.45,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-litm-es",
+    "title": "Legend in the Mist en español",
+    "tagline": "El sistema oficial de Foundry, revisado y traducido al español de España.",
+    "accent": "#d6b26e",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.42,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-pizarra",
+    "title": "Pizarra",
+    "tagline": "Pizarra de investigación colaborativa: corcho, hilos y diarios colgados.",
+    "accent": "#c98b4a",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.4,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "party-corner-portraits-plus",
+    "title": "Party Corner Portraits +",
+    "tagline": "Retratos del grupo: vista ampliada, estudio de aspecto, vídeo y GIF.",
+    "accent": "#5f9ea0",
+    "art": "docs/img/hero.png",
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-ol-attack",
+    "title": "MR- OL Attack",
+    "tagline": "Reglas de la casa de D&D 5e desde la ficha: panel rápido, economía de acciones y fichas vinculadas.",
+    "accent": "#741b2b",
+    "art": "docs/img/monitor-claro-es.webp",
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.25,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-kit-desguazador",
+    "title": "Kit del Desguazador",
+    "tagline": "Shipbreakers Toolkit de Mothership en castellano: naves, averías y combate naval.",
+    "accent": "#d94a3d",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-mentira-cochina",
+    "title": "¡Mentira Cochina!",
+    "tagline": "Un día en Villa Pingüino en que todas las mentiras se vuelven verdad. Aventura y sistema al estilo shōnen de 1995.",
+    "accent": "#e2172e",
+    "art": "assets/laminas/pdf-acto2.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-wages-of-sin",
+    "title": "Wages of Sin",
+    "tagline": "Las 100 órdenes de busca, 10 cazarrecompensas y la Luna Carcelaria para Mothership 1e, en español.",
+    "accent": "#c0392b",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.6,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-wicked-ones-es",
+    "title": "Wicked Ones: Campaña y mejoras",
+    "tagline": "«El Valle Silencioso», hojas sin cajas, creador de monstruos, asistente para el DJ y dados propios.",
+    "accent": "#e0883a",
+    "art": "assets/escenas/esc-portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-doncella-escarcha",
+    "title": "La Rima de la Doncella",
+    "tagline": "Valle del Viento Helado convertido a Legend in the Mist: héroes, Diez Ciudades y desafíos ilustrados.",
+    "accent": "#6fb7d6",
+    "art": "assets/scenes/bryn-shander-la-villa-amurallada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "repo": "mr-chronicle",
+    "title": "Chronicle",
+    "tagline": "Tu partida. Todas sus voces. Graba tus sesiones como podcast multipista y transcríbelas.",
+    "accent": "#d23c3c",
+    "art": "docs/imagenes/portada.png",
+    "crop": [
+      0.5,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.6,
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-5e-to-litm",
+    "title": "Conversor 5e a Legend in the Mist",
+    "tagline": "Convierte personajes de D&D 5e en héroes de Legend in the Mist, de forma asistida (beta).",
+    "accent": "#d6b26e"
+  },
+  {
+    "repo": "mr-agua-va",
+    "title": "¡Agua Va!",
+    "tagline": "Un día de verano en Nerima: agua fría, animal; agua caliente, persona. Doble forma, Carteles de Madera y ¡PELEA! estilo recreativa.",
+    "accent": "#12a5d6",
+    "art": "assets/laminas/pdf-acto2.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  }
 ]
