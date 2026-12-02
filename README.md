@@ -18,7 +18,7 @@
   <img src="https://img.shields.io/badge/Foundry_VTT-13_%7C_14-2B4B6F?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white" alt="Foundry VTT 13 y 14" />
   <img src="https://img.shields.io/badge/JavaScript-D8A657?style=for-the-badge&logo=javascript&logoColor=1A1F2B" alt="JavaScript" />
   <img src="https://img.shields.io/badge/ES_%7C_EN-i18n-1F6F78?style=for-the-badge" alt="Español e inglés" />
-  <img src="https://img.shields.io/badge/43_proyectos-7B3F61?style=for-the-badge" alt="43 proyectos" />
+  <img src="https://img.shields.io/badge/42_proyectos-7B3F61?style=for-the-badge" alt="42 proyectos" />
 </p>
 
 <p align="center">
@@ -399,17 +399,6 @@
 <sub><a href="https://github.com/ManuRomera/mr-kit-desguazador">Repositorio</a> · <a href="https://manuromera.github.io/mr-kit-desguazador/">Página</a></sub><br>
 <img src="./badges/descargas-flat/mr-kit-desguazador.svg" alt="Descargas de MR · Kit del Desguazador">
 </td>
-  </tr>
-  <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ManuRomera/mr-ol-attack"><img src="./banners/mr-ol-attack.webp" alt="MR- OL Attack" width="100%"></a>
-<br>
-<b>MR- OL Attack</b><br>
-<sub>Reglas de la casa de D&amp;D 5e desde la ficha: panel rápido, economía de acciones, Furia persistente y fichas vinculadas. Fork de OL Attack que se instala junto al original.</sub><br>
-<sub><a href="https://github.com/ManuRomera/mr-ol-attack">Repositorio</a></sub><br>
-<img src="./badges/descargas-flat/mr-ol-attack.svg" alt="Descargas de MR- OL Attack">
-</td>
-<td width="50%" valign="top"></td>
   </tr>
 </table>
 
