@@ -32,8 +32,8 @@ NOV = sorted(D.get("novedades", []), key=lambda n: n["fecha"], reverse=True)[:3]
 fecha = lambda f: "{2}-{1}-{0}".format(*f.split("-"))
 def novedad_md(n):
     url = n.get("enlace") or GH + n["repo"]
-    return (f'<tr>\n<td width="55%" valign="top"><a href="{url}"><img src="./{n["imagen"]}" alt="{escape(n["titulo"])}" width="100%"></a></td>\n'
-            f'<td width="45%" valign="top"><sub>{fecha(n["fecha"])} · <a href="{GH}{n["repo"]}">{escape(NOM.get(n["repo"], n["repo"]))}</a></sub><br>\n'
+    return (f'<tr>\n<td valign="top"><a href="{url}"><img src="./{n["imagen"]}" alt="{escape(n["titulo"])}" width="100%"></a><br>\n'
+            f'<sub>{fecha(n["fecha"])} · <a href="{GH}{n["repo"]}">{escape(NOM.get(n["repo"], n["repo"]))}</a></sub><br>\n'
             f'<b>{escape(n["titulo"])}</b><br><br>\n{md_i(escape(n["texto"], quote=False))}<br><br>\n<a href="{url}"><b>Ver la novedad →</b></a></td>\n</tr>')
 novedades = ("<h2 align=\"center\">🆕 Novedades</h2>\n\n<table>\n" + "\n".join(novedad_md(n) for n in NOV) + "\n</table>\n\n") if NOV else ""
 

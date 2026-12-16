@@ -35,8 +35,8 @@
 
 <table>
 <tr>
-<td width="55%" valign="top"><a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"><img src="./novedades/mr-direccion-animos.gif" alt="MR- Dirección 0.16 · Ánimos de las figuras" width="100%"></a></td>
-<td width="45%" valign="top"><sub>16-12-2026 · <a href="https://github.com/ManuRomera/mr-direccion">MR- Dirección</a></sub><br>
+<td valign="top"><a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"><img src="./novedades/mr-direccion-animos.gif" alt="MR- Dirección 0.16 · Ánimos de las figuras" width="100%"></a><br>
+<sub>16-12-2026 · <a href="https://github.com/ManuRomera/mr-direccion">MR- Dirección</a></sub><br>
 <b>MR- Dirección 0.16 · Ánimos de las figuras</b><br><br>
 El máster prepara variantes de cada personaje (asustado, en combate, investigando, herido, alegre…) y cada jugador cambia la suya con un clic desde el menú del token. Cada escena puede poner un ánimo a todos al mostrarla, y la figura conserva los pies y la altura aunque cambie de imagen.<br><br>
 <a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"><b>Ver la novedad →</b></a></td>
