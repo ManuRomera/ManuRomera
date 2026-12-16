@@ -280,5 +280,15 @@
   "mr-doncella-escarcha": "MR · La Rima de la Doncella",
   "mr-chronicle": "MR · Chronicle",
   "mr-5e-to-litm": "MR · 5e a LitM"
- }
+ },
+ "novedades": [
+  {
+   "fecha": "2026-12-16",
+   "repo": "mr-direccion",
+   "titulo": "MR- Dirección 0.16 · Ánimos de las figuras",
+   "texto": "El máster prepara variantes de cada personaje (asustado, en combate, investigando, herido, alegre…) y cada jugador cambia la suya con un clic desde el menú del token. Cada escena puede poner un ánimo a todos al mostrarla, y la figura conserva los pies y la altura aunque cambie de imagen.",
+   "imagen": "novedades/mr-direccion-animos.gif",
+   "enlace": "https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"
+  }
+ ]
 }

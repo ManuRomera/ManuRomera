@@ -27,6 +27,15 @@ def tabla(proy):
 
 nav = " ".join(f'<a href="#{c["id"]}"><img src="https://img.shields.io/badge/{quote(c["titulo"].replace(" ","_").replace("-","--"))}-{len(c["proyectos"])}-{c["accent"].lstrip("#")}?style=for-the-badge&labelColor=1a1f2b" alt="{c["titulo"]}"></a>' for c in D["categorias"])
 total = sum(len(c["proyectos"]) for c in D["categorias"])
+# Novedades: las 3 más recientes de portada.json → "novedades" (fecha, repo, titulo, texto, imagen en ./novedades/, enlace opcional).
+NOV = sorted(D.get("novedades", []), key=lambda n: n["fecha"], reverse=True)[:3]
+fecha = lambda f: "{2}-{1}-{0}".format(*f.split("-"))
+def novedad_md(n):
+    url = n.get("enlace") or GH + n["repo"]
+    return (f'<tr>\n<td width="55%" valign="top"><a href="{url}"><img src="./{n["imagen"]}" alt="{escape(n["titulo"])}" width="100%"></a></td>\n'
+            f'<td width="45%" valign="top"><sub>{fecha(n["fecha"])} · <a href="{GH}{n["repo"]}">{escape(NOM.get(n["repo"], n["repo"]))}</a></sub><br>\n'
+            f'<b>{escape(n["titulo"])}</b><br><br>\n{md_i(escape(n["texto"], quote=False))}<br><br>\n<a href="{url}"><b>Ver la novedad →</b></a></td>\n</tr>')
+novedades = ("<h2 align=\"center\">🆕 Novedades</h2>\n\n<table>\n" + "\n".join(novedad_md(n) for n in NOV) + "\n</table>\n\n") if NOV else ""
 
 out = f'''<p align="center">
   <img src="./banner.png" alt="Manu Romera · Foundry VTT, sistemas, módulos y herramientas para jugar mejor" width="100%" />
@@ -61,7 +70,7 @@ out = f'''<p align="center">
 
 <p align="center"><a href="https://github.com/ManuRomera?tab=repositories"><img src="./badges/resumen.svg" alt="Resumen de descargas de todos los proyectos" width="100%"></a></p>
 
-'''
+''' + novedades
 for c in D["categorias"]:
     out += f'<a id="{c["id"]}"></a>\n<p align="center"><img src="./banners/seccion-{c["id"]}.webp" alt="{c["titulo"]}" width="100%"></p>\n\n{tabla(c["proyectos"])}\n\n'
 out += '''---
@@ -102,6 +111,9 @@ for c in D["categorias"]:
                   f'<div><small>{c["tipo"]}</small><h3>{escape(n)}</h3><p>{md_i(escape(desc, quote=False))}</p><span>Explorar ↗</span></div>{cuenta(repo)}</a>')
     secs += (f'<section id="{c["id"]}" style="--a:{c["accent"]}"><div class="sh"><h2>{c["titulo"]}</h2><p>{c["lema"]}</p><b>{len(c["proyectos"])}</b></div>'
              f'<div class="grid">{cards}</div></section>')
+nov_html = ('<section id="novedades" style="--a:#d6af76"><div class="sh"><h2>Novedades</h2><p>Lo último que ha salido</p></div><div class="news">'
+            + "".join(f'<a class="new" href="{n.get("enlace") or GH + n["repo"]}"><img src="{RAW}{n["imagen"]}" alt="" loading="lazy"><div><small>{fecha(n["fecha"])} · {escape(NOM.get(n["repo"], n["repo"]))}</small><h3>{escape(n["titulo"])}</h3><p>{md_i(escape(n["texto"], quote=False))}</p><span>Ver la novedad ↗</span></div></a>' for n in NOV)
+            + '</div></section>') if NOV else ""
 chips = "".join(f'<a href="#{c["id"]}" style="--a:{c["accent"]}">{c["titulo"]} <b>{len(c["proyectos"])}</b></a>' for c in D["categorias"])
 html = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101118"><title>Proyectos de rol · Manu Romera</title><meta name="description" content="Sistemas, aventuras, herramientas y traducciones de Manu Romera para Foundry VTT.">
 <style>
@@ -117,6 +129,7 @@ section{{padding-top:34px}}.sh{{display:grid;grid-template-columns:1fr auto;gap:
 .grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}}
 .card{{display:flex;flex-direction:column;background:linear-gradient(145deg,#22232c,#181920);border:1px solid #393a43;border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .2s,border-color .2s}}.card:hover,.card:focus-visible{{transform:translateY(-4px);border-color:var(--a);outline:none}}
 .card img{{width:100%;aspect-ratio:10/3;object-fit:cover;display:block}}.card div{{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}}.card small{{color:var(--a);text-transform:uppercase;letter-spacing:.17em;font-weight:800;font-size:.7rem}}.card h3{{margin:6px 0;font-size:1.25rem;line-height:1.15}}.card p{{margin:0;color:var(--mut);font-size:.92rem}}.card span{{margin-top:auto;padding-top:14px;color:var(--a);font-weight:700;font-size:.9rem}}
+.news{{display:grid;gap:16px}}.new{{display:grid;grid-template-columns:1.25fr 1fr;background:linear-gradient(145deg,#22232c,#181920);border:1px solid #393a43;border-radius:14px;overflow:hidden;text-decoration:none;transition:border-color .2s}}.new:hover,.new:focus-visible{{border-color:var(--a);outline:none}}.new img{{width:100%;height:100%;object-fit:cover;display:block}}.new div{{padding:20px 22px;display:flex;flex-direction:column}}.new small{{color:var(--a);text-transform:uppercase;letter-spacing:.14em;font-weight:800;font-size:.72rem}}.new h3{{margin:8px 0;font-size:1.4rem;line-height:1.15}}.new p{{margin:0;color:var(--mut)}}.new span{{margin-top:auto;padding-top:14px;color:var(--a);font-weight:700}}@media(max-width:760px){{.new{{grid-template-columns:1fr}}}}
 footer{{border-top:1px solid #353640;margin-top:60px;padding:26px 0 45px;color:var(--mut);font-size:.9rem}}
 @media(max-width:960px){{.grid{{grid-template-columns:repeat(2,1fr)}}}}@media(max-width:600px){{.grid{{grid-template-columns:1fr}}.hero div{{padding:24px}}.sh h2{{font-size:1.6rem}}}}
 @media(prefers-reduced-motion:reduce){{*{{transition:none!important;scroll-behavior:auto!important}}}}
@@ -125,7 +138,7 @@ footer{{border-top:1px solid #353640;margin-top:60px;padding:26px 0 45px;color:v
 <main>
 <div class="hero"><div><small>Sistemas · aventuras · herramientas · traducciones</small><h1>Proyectos de rol</h1><p>Las herramientas y mundos que voy creando para nuestras mesas de Foundry VTT. Entra en cada proyecto para conocerlo y llegar a su descarga e instalación.</p></div></div>
 <img class="panel" src="{RAW}badges/resumen.svg" alt="Resumen de descargas" loading="lazy">
-<nav class="chips" aria-label="Categorías">{chips}</nav>
+{nov_html}<nav class="chips" aria-label="Categorías">{chips}</nav>
 {secs}
 </main>
 <footer>Manu Romera · Los créditos y condiciones de uso de cada obra figuran en su repositorio.</footer>
