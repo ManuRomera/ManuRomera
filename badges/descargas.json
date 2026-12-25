@@ -11,7 +11,7 @@
   "con_archivos": true,
   "descargas": 47
  },
- "_total": 3744,
+ "_total": 3750,
  "brindlewood-bay-foundry": {
   "con_archivos": true,
   "descargas": 115
@@ -38,7 +38,7 @@
  },
  "imserso-to-the-limit": {
   "con_archivos": true,
-  "descargas": 92
+  "descargas": 93
  },
  "los-abuelos-de-la-justicia": {
   "con_archivos": false,
@@ -64,13 +64,25 @@
   "con_archivos": true,
   "descargas": 57
  },
+ "mr-ballena-cielo": {
+  "con_archivos": false,
+  "descargas": 0
+ },
  "mr-bruja": {
   "con_archivos": true,
   "descargas": 36
  },
+ "mr-censo-tormenta": {
+  "con_archivos": true,
+  "descargas": 0
+ },
  "mr-chronicle": {
   "con_archivos": true,
   "descargas": 48
+ },
+ "mr-crimen-sala-vacia": {
+  "con_archivos": true,
+  "descargas": 0
  },
  "mr-cuentos-de-animas": {
   "con_archivos": true,
@@ -78,7 +90,7 @@
  },
  "mr-direccion": {
   "con_archivos": true,
-  "descargas": 384
+  "descargas": 385
  },
  "mr-doncella-escarcha": {
   "con_archivos": true,
@@ -100,6 +112,22 @@
   "con_archivos": true,
   "descargas": 73
  },
+ "mr-estacion-monstruos": {
+  "con_archivos": true,
+  "descargas": 0
+ },
+ "mr-faro": {
+  "con_archivos": true,
+  "descargas": 0
+ },
+ "mr-guerra-futura": {
+  "con_archivos": true,
+  "descargas": 0
+ },
+ "mr-jardin-cristal-negro": {
+  "con_archivos": true,
+  "descargas": 0
+ },
  "mr-kill-mice": {
   "con_archivos": true,
   "descargas": 26
@@ -116,6 +144,10 @@
   "con_archivos": true,
   "descargas": 7
  },
+ "mr-marea": {
+  "con_archivos": true,
+  "descargas": 0
+ },
  "mr-mausritter-es": {
   "con_archivos": true,
   "descargas": 42
@@ -131,6 +163,10 @@
  "mr-nadir": {
   "con_archivos": true,
   "descargas": 59
+ },
+ "mr-nieve": {
+  "con_archivos": true,
+  "descargas": 0
  },
  "mr-nosotras-las-brujas": {
   "con_archivos": true,
@@ -175,6 +211,10 @@
  "mr-story-night": {
   "con_archivos": true,
   "descargas": 75
+ },
+ "mr-subasta-de-las-sombras": {
+  "con_archivos": true,
+  "descargas": 0
  },
  "mr-tahures": {
   "con_archivos": true,
@@ -250,6 +290,6 @@
  },
  "ysystem3-srd": {
   "con_archivos": true,
-  "descargas": 425
+  "descargas": 429
  }
 }
