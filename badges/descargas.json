@@ -11,7 +11,7 @@
   "con_archivos": true,
   "descargas": 47
  },
- "_total": 3750,
+ "_total": 3869,
  "brindlewood-bay-foundry": {
   "con_archivos": true,
   "descargas": 115
@@ -65,8 +65,8 @@
   "descargas": 57
  },
  "mr-ballena-cielo": {
-  "con_archivos": false,
-  "descargas": 0
+  "con_archivos": true,
+  "descargas": 12
  },
  "mr-bruja": {
   "con_archivos": true,
@@ -74,7 +74,7 @@
  },
  "mr-censo-tormenta": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-chronicle": {
   "con_archivos": true,
@@ -82,7 +82,7 @@
  },
  "mr-crimen-sala-vacia": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-cuentos-de-animas": {
   "con_archivos": true,
@@ -114,19 +114,19 @@
  },
  "mr-estacion-monstruos": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 11
  },
  "mr-faro": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-guerra-futura": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-jardin-cristal-negro": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-kill-mice": {
   "con_archivos": true,
@@ -146,7 +146,7 @@
  },
  "mr-marea": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-mausritter-es": {
   "con_archivos": true,
@@ -166,7 +166,7 @@
  },
  "mr-nieve": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-nosotras-las-brujas": {
   "con_archivos": true,
@@ -214,7 +214,7 @@
  },
  "mr-subasta-de-las-sombras": {
   "con_archivos": true,
-  "descargas": 0
+  "descargas": 12
  },
  "mr-tahures": {
   "con_archivos": true,
