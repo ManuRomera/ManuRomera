@@ -11,7 +11,7 @@
   "con_archivos": true,
   "descargas": 47
  },
- "_total": 3869,
+ "_total": 3901,
  "brindlewood-bay-foundry": {
   "con_archivos": true,
   "descargas": 115
@@ -62,7 +62,7 @@
  },
  "mr-agua-va": {
   "con_archivos": true,
-  "descargas": 57
+  "descargas": 59
  },
  "mr-ballena-cielo": {
   "con_archivos": true,
@@ -70,7 +70,7 @@
  },
  "mr-bruja": {
   "con_archivos": true,
-  "descargas": 36
+  "descargas": 37
  },
  "mr-censo-tormenta": {
   "con_archivos": true,
@@ -78,7 +78,7 @@
  },
  "mr-chronicle": {
   "con_archivos": true,
-  "descargas": 48
+  "descargas": 49
  },
  "mr-crimen-sala-vacia": {
   "con_archivos": true,
@@ -114,11 +114,11 @@
  },
  "mr-estacion-monstruos": {
   "con_archivos": true,
-  "descargas": 11
+  "descargas": 12
  },
  "mr-faro": {
   "con_archivos": true,
-  "descargas": 12
+  "descargas": 14
  },
  "mr-guerra-futura": {
   "con_archivos": true,
@@ -146,7 +146,7 @@
  },
  "mr-marea": {
   "con_archivos": true,
-  "descargas": 12
+  "descargas": 14
  },
  "mr-mausritter-es": {
   "con_archivos": true,
@@ -182,7 +182,7 @@
  },
  "mr-puertas-de-nadie": {
   "con_archivos": true,
-  "descargas": 61
+  "descargas": 63
  },
  "mr-reinado-del-terror": {
   "con_archivos": true,
@@ -246,11 +246,11 @@
  },
  "mr-wicked-ones-es": {
   "con_archivos": true,
-  "descargas": 123
+  "descargas": 124
  },
  "ocho-lanzas": {
   "con_archivos": true,
-  "descargas": 17
+  "descargas": 18
  },
  "ol-attack": {
   "con_archivos": true,
@@ -290,6 +290,6 @@
  },
  "ysystem3-srd": {
   "con_archivos": true,
-  "descargas": 429
+  "descargas": 448
  }
 }
