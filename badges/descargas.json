@@ -11,7 +11,7 @@
   "con_archivos": true,
   "descargas": 49
  },
- "_total": 3764,
+ "_total": 3808,
  "brindlewood-bay-foundry": {
   "con_archivos": true,
   "descargas": 117
@@ -34,11 +34,11 @@
  },
  "grimwild-es": {
   "con_archivos": true,
-  "descargas": 16
+  "descargas": 18
  },
  "imserso-to-the-limit": {
   "con_archivos": true,
-  "descargas": 95
+  "descargas": 98
  },
  "los-abuelos-de-la-justicia": {
   "con_archivos": false,
@@ -94,7 +94,7 @@
  },
  "mr-entre-ruinas": {
   "con_archivos": true,
-  "descargas": 34
+  "descargas": 37
  },
  "mr-esclusas-de-nadie": {
   "con_archivos": true,
@@ -142,11 +142,11 @@
  },
  "mr-mentira-cochina": {
   "con_archivos": true,
-  "descargas": 32
+  "descargas": 37
  },
  "mr-mothership-es": {
   "con_archivos": true,
-  "descargas": 109
+  "descargas": 114
  },
  "mr-nadir": {
   "con_archivos": true,
@@ -158,7 +158,7 @@
  },
  "mr-nosotras-las-brujas": {
   "con_archivos": true,
-  "descargas": 52
+  "descargas": 55
  },
  "mr-ol-attack": {
   "con_archivos": true,
@@ -194,7 +194,7 @@
  },
  "mr-story-night": {
   "con_archivos": true,
-  "descargas": 77
+  "descargas": 79
  },
  "mr-subasta-de-las-sombras": {
   "con_archivos": true,
@@ -230,7 +230,7 @@
  },
  "mr-wicked-ones-es": {
   "con_archivos": true,
-  "descargas": 126
+  "descargas": 131
  },
  "ocho-lanzas": {
   "con_archivos": true,
@@ -250,7 +250,7 @@
  },
  "ruido-blanco": {
   "con_archivos": true,
-  "descargas": 17
+  "descargas": 30
  },
  "standee-portrait": {
   "con_archivos": true,
@@ -270,6 +270,6 @@
  },
  "ysystem3-srd": {
   "con_archivos": true,
-  "descargas": 454
+  "descargas": 457
  }
 }
