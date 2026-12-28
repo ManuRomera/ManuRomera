@@ -542,5 +542,97 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "repo": "mr-puertas-de-nadie",
+    "title": "Las puertas de nadie",
+    "tagline": "Seis puertas. Al cerrarlas, la sala gira.",
+    "accent": "#c98a4b",
+    "art": "assets/escenas/00-portada-coleccionista.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-esclusas-de-nadie",
+    "title": "Esclusas de nadie",
+    "tagline": "Hace seis años salisteis vivos de aquel bote.",
+    "accent": "#d2452f",
+    "art": "assets/escenas/00-portada.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "mr-kill-mice",
+    "title": "Kill Mice",
+    "tagline": "Cinco nombres en una libreta amarilla.",
+    "accent": "#f2c21a",
+    "art": "assets/portada-mundo.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.06
+    ]
+  },
+  {
+    "repo": "mr-requeson-waterdeep",
+    "title": "Requesón en Waterdeep",
+    "tagline": "Anoche brindasteis. Esta mañana falta la pulsera.",
+    "accent": "#d0508f",
+    "art": "assets/portada-mundo.webp",
+    "mode": "full",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "repo": "rp-accessibility",
+    "title": "RP Accessibility",
+    "tagline": "Menos deslumbramiento, más contraste.",
+    "accent": "#ffd166"
+  },
+  {
+    "repo": "mr-mausritter-es",
+    "title": "Mausritter ES",
+    "tagline": "Ratones valientes, en castellano.",
+    "accent": "#c9a45a",
+    "art": "docs/img/banner.webp",
+    "crop": [
+      0.665,
+      0,
+      1,
+      1
+    ],
+    "mode": "right",
+    "region": 0.56,
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "repo": "translation-spanish-daggerheart",
+    "title": "Daggerheart ES",
+    "tagline": "Traducción no oficial al español.",
+    "accent": "#8d7bd6",
+    "art": "docs/img/ficha.png",
+    "mode": "right",
+    "region": 0.44,
+    "focus": [
+      0,
+      0
+    ],
+    "crop": [
+      0.34,
+      0,
+      1,
+      0.8
+    ]
   }
 ]

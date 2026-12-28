@@ -18,7 +18,7 @@
   <img src="https://img.shields.io/badge/Foundry_VTT-13_%7C_14-2B4B6F?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white" alt="Foundry VTT 13 y 14" />
   <img src="https://img.shields.io/badge/JavaScript-D8A657?style=for-the-badge&logo=javascript&logoColor=1A1F2B" alt="JavaScript" />
   <img src="https://img.shields.io/badge/ES_%7C_EN-i18n-1F6F78?style=for-the-badge" alt="Español e inglés" />
-  <img src="https://img.shields.io/badge/41_proyectos-7B3F61?style=for-the-badge" alt="41 proyectos" />
+  <img src="https://img.shields.io/badge/50_proyectos-7B3F61?style=for-the-badge" alt="50 proyectos" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<a href="#sistemas"><img src="https://img.shields.io/badge/Sistemas-16-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Sistemas"></a> <a href="#aventuras"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_aventura-8-b5484f?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de aventura"></a> <a href="#herramientas"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_herramientas-14-3fb0ac?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de herramientas"></a> <a href="#traducciones"><img src="https://img.shields.io/badge/Traducciones-3-7fbf8a?style=for-the-badge&labelColor=1a1f2b" alt="Traducciones"></a>
+<a href="#sistemas"><img src="https://img.shields.io/badge/Sistemas-16-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Sistemas"></a> <a href="#aventuras"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_aventura-13-b5484f?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de aventura"></a> <a href="#herramientas"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_herramientas-16-3fb0ac?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de herramientas"></a> <a href="#traducciones"><img src="https://img.shields.io/badge/Traducciones-5-7fbf8a?style=for-the-badge&labelColor=1a1f2b" alt="Traducciones"></a>
 </p>
 
 <p align="center"><a href="https://github.com/ManuRomera?tab=repositories"><img src="./badges/resumen.svg" alt="Resumen de descargas de todos los proyectos" width="100%"></a></p>
@@ -35,11 +35,11 @@
 
 <table>
 <tr>
-<td valign="top"><a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"><img src="./novedades/mr-direccion-animos.gif" alt="MR- Dirección 0.16 · Ánimos de las figuras" width="100%"></a><br>
-<sub>16-12-2026 · <a href="https://github.com/ManuRomera/mr-direccion">MR- Dirección</a></sub><br>
-<b>MR- Dirección 0.16 · Ánimos de las figuras</b><br><br>
-El máster prepara variantes de cada personaje (asustado, en combate, investigando, herido, alegre…) y cada jugador cambia la suya con un clic desde el menú del token. Cada escena puede poner un ánimo a todos al mostrarla, y la figura conserva los pies y la altura aunque cambie de imagen.<br><br>
-<a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"><b>Ver la novedad →</b></a></td>
+<td valign="top"><a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.19.0"><img src="./novedades/mr-direccion-divisiones.webp" alt="MR- Dirección 0.19 · Motivos en divisiones" width="100%"></a><br>
+<sub>23-12-2026 · <a href="https://github.com/ManuRomera/mr-direccion">MR- Dirección</a></sub><br>
+<b>MR- Dirección 0.19 · Motivos en divisiones</b><br><br>
+Los motivos musicales se reparten en divisiones propias (combate, atmósfera, momentos clave… lo que pida tu partida). Se crean, se ordenan y se pliegan desde el menú de la barra, arrastrando, sin salir de la escena.<br><br>
+<a href="https://github.com/ManuRomera/mr-direccion/releases/tag/v0.19.0"><b>Ver la novedad →</b></a></td>
 </tr>
 </table>
 
@@ -57,12 +57,12 @@ El máster prepara variantes de cada personaje (asustado, en combate, investigan
 <img src="./badges/descargas-flat/mr-mentira-cochina.svg" alt="Descargas de MR · ¡Mentira Cochina!">
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ManuRomera/mr-agua-va"><img src="./banners/mr-agua-va.webp" alt="mr-agua-va" width="100%"></a>
+<a href="https://github.com/ManuRomera/mr-agua-va"><img src="./banners/mr-agua-va.webp" alt="MR · ¡Agua Va!" width="100%"></a>
 <br>
-<b>mr-agua-va</b><br>
+<b>MR · ¡Agua Va!</b><br>
 <sub>Comedia de artes marciales en Nerima: cuatro malditos de Jusenkyo, Carteles de Madera, Termo Portátil y ¡PELEA!, combates de recreativa con barras de Dignidad y Técnicas Secretas.</sub><br>
 <sub><a href="https://github.com/ManuRomera/mr-agua-va">Repositorio</a></sub><br>
-<img src="./badges/descargas-flat/mr-agua-va.svg" alt="Descargas de mr-agua-va">
+<img src="./badges/descargas-flat/mr-agua-va.svg" alt="Descargas de MR · ¡Agua Va!">
 </td>
   </tr>
   <tr>
@@ -269,6 +269,53 @@ El máster prepara variantes de cada personaje (asustado, en combate, investigan
 <img src="./badges/descargas-flat/los-abuelos-de-la-justicia.svg" alt="Descargas de Los Abuelos de la Justicia">
 </td>
   </tr>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-puertas-de-nadie"><img src="./banners/mr-puertas-de-nadie.webp" alt="MR · Las puertas de nadie" width="100%"></a>
+<br>
+<b>MR · Las puertas de nadie</b><br>
+<sub>Os dormís en una posada y despertáis en una sala con seis puertas: mazmorra que gira para D&amp;D 5e, de una sesión, en español e inglés.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-puertas-de-nadie">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-puertas-de-nadie.svg" alt="Descargas de MR · Las puertas de nadie">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-esclusas-de-nadie"><img src="./banners/mr-esclusas-de-nadie.webp" alt="MR · Esclusas de nadie" width="100%"></a>
+<br>
+<b>MR · Esclusas de nadie</b><br>
+<sub>Hace seis años salisteis vivos de aquel bote: dos sesiones de encierro para Mothership 1e en un cilindro de salas que gira. En español e inglés.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-esclusas-de-nadie">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-esclusas-de-nadie.svg" alt="Descargas de MR · Esclusas de nadie">
+</td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-kill-mice"><img src="./banners/mr-kill-mice.webp" alt="MR · Kill Mice" width="100%"></a>
+<br>
+<b>MR · Kill Mice</b><br>
+<sub>Venganza en dos volúmenes para Mausritter: Lista de Muerte, 88 Maníacos y dados que explotan.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-kill-mice">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-kill-mice.svg" alt="Descargas de MR · Kill Mice">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-reservoir-mice"><img src="./banners/mr-reservoir-mice.webp" alt="MR · Reservoir Mice" width="100%"></a>
+<br>
+<b>MR · Reservoir Mice</b><br>
+<sub>Un golpe que salió mal, seis secretos y un duelo de miradas: thriller de una sesión para Mausritter.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-reservoir-mice">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-reservoir-mice.svg" alt="Descargas de MR · Reservoir Mice">
+</td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-requeson-waterdeep"><img src="./banners/mr-requeson-waterdeep.webp" alt="MR · Requesón en Waterdeep" width="100%"></a>
+<br>
+<b>MR · Requesón en Waterdeep</b><br>
+<sub>Comedia criminal de resaca para Mausritter: nadie recuerda la noche, falta una pulsera y cuatro frentes aprietan a la vez.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-requeson-waterdeep">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-requeson-waterdeep.svg" alt="Descargas de MR · Requesón en Waterdeep">
+</td>
+<td width="50%"></td>
+  </tr>
 </table>
 
 <a id="herramientas"></a>
@@ -313,12 +360,12 @@ El máster prepara variantes de cada personaje (asustado, en combate, investigan
   </tr>
   <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ManuRomera/mr-telegram"><img src="./banners/mr-telegram.webp" alt="M.R. Telegram" width="100%"></a>
+<a href="https://github.com/ManuRomera/mr-telegram"><img src="./banners/mr-telegram.webp" alt="MR · Telegram" width="100%"></a>
 <br>
-<b>M.R. Telegram</b><br>
+<b>MR · Telegram</b><br>
 <sub>Comunicación privada: mensajería, telegramas, cartas, terminales y tiradas secretas.</sub><br>
 <sub><a href="https://github.com/ManuRomera/mr-telegram">Repositorio</a> · <a href="https://manuromera.github.io/mr-telegram/">Página</a></sub><br>
-<img src="./badges/descargas-flat/mr-telegram.svg" alt="Descargas de M.R. Telegram">
+<img src="./badges/descargas-flat/mr-telegram.svg" alt="Descargas de MR · Telegram">
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ManuRomera/mr-la-ultima-emision"><img src="./banners/mr-la-ultima-emision.webp" alt="MR · La Última Emisión" width="100%"></a>
@@ -401,6 +448,24 @@ El máster prepara variantes de cada personaje (asustado, en combate, investigan
 <img src="./badges/descargas-flat/mr-kit-desguazador.svg" alt="Descargas de MR · Kit del Desguazador">
 </td>
   </tr>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-ol-attack"><img src="./banners/mr-ol-attack.webp" alt="MR · OL Attack" width="100%"></a>
+<br>
+<b>MR · OL Attack</b><br>
+<sub>Combate de D&amp;D 5e desde la ficha: panel rápido, acciones de cada turno, reacciones y maestrías en la tarjeta.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-ol-attack">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/mr-ol-attack.svg" alt="Descargas de MR · OL Attack">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/rp-accessibility"><img src="./banners/rp-accessibility.webp" alt="RP Accessibility" width="100%"></a>
+<br>
+<b>RP Accessibility</b><br>
+<sub>Menos deslumbramiento y más contraste en Foundry, para baja visión, fotofobia y retinosis pigmentaria.</sub><br>
+<sub><a href="https://github.com/ManuRomera/rp-accessibility">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/rp-accessibility.svg" alt="Descargas de RP Accessibility">
+</td>
+  </tr>
 </table>
 
 <a id="traducciones"></a>
@@ -433,6 +498,24 @@ El máster prepara variantes de cada personaje (asustado, en combate, investigan
 <sub>Grimwild: interfaz, compendios, creación guiada, herramientas de DJ y accesibilidad.</sub><br>
 <sub><a href="https://github.com/ManuRomera/grimwild-es">Repositorio</a> · <a href="https://manuromera.github.io/grimwild-es/">Página</a></sub><br>
 <img src="./badges/descargas-flat/grimwild-es.svg" alt="Descargas de Grimwild ES">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/mr-mausritter-es"><img src="./banners/mr-mausritter-es.webp" alt="Mausritter ES" width="100%"></a>
+<br>
+<b>Mausritter ES</b><br>
+<sub>Mausritter: interfaz en español, equipo ilustrado, inventario en lista y combate automatizado.</sub><br>
+<sub><a href="https://github.com/ManuRomera/mr-mausritter-es">Repositorio</a> · <a href="https://manuromera.github.io/mr-mausritter-es/">Página</a></sub><br>
+<img src="./badges/descargas-flat/mr-mausritter-es.svg" alt="Descargas de Mausritter ES">
+</td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ManuRomera/translation-spanish-daggerheart"><img src="./banners/translation-spanish-daggerheart.webp" alt="Daggerheart ES" width="100%"></a>
+<br>
+<b>Daggerheart ES</b><br>
+<sub>Daggerheart: interfaz, catorce compendios y contenido de las fichas, para Foundry 13.</sub><br>
+<sub><a href="https://github.com/ManuRomera/translation-spanish-daggerheart">Repositorio</a></sub><br>
+<img src="./badges/descargas-flat/translation-spanish-daggerheart.svg" alt="Descargas de Daggerheart ES">
 </td>
 <td width="50%"></td>
   </tr>

@@ -113,6 +113,26 @@
     [
      "los-abuelos-de-la-justicia",
      "La aventura de IMSERSO to the limit, lista para importar en Foundry."
+    ],
+    [
+     "mr-puertas-de-nadie",
+     "Os dormís en una posada y despertáis en una sala con seis puertas: mazmorra que gira para D&D 5e, de una sesión, en español e inglés."
+    ],
+    [
+     "mr-esclusas-de-nadie",
+     "Hace seis años salisteis vivos de aquel bote: dos sesiones de encierro para Mothership 1e en un cilindro de salas que gira. En español e inglés."
+    ],
+    [
+     "mr-kill-mice",
+     "Venganza en dos volúmenes para Mausritter: Lista de Muerte, 88 Maníacos y dados que explotan."
+    ],
+    [
+     "mr-reservoir-mice",
+     "Un golpe que salió mal, seis secretos y un duelo de miradas: thriller de una sesión para Mausritter."
+    ],
+    [
+     "mr-requeson-waterdeep",
+     "Comedia criminal de resaca para Mausritter: nadie recuerda la noche, falta una pulsera y cuatro frentes aprietan a la vez."
     ]
    ]
   },
@@ -179,6 +199,14 @@
     [
      "mr-kit-desguazador",
      "Las naves del Kit del Desguazador de Mothership: dossier, megadaño con Casco, combate naval, viajes y billetes, y averías de mantenimiento."
+    ],
+    [
+     "mr-ol-attack",
+     "Combate de D&D 5e desde la ficha: panel rápido, acciones de cada turno, reacciones y maestrías en la tarjeta."
+    ],
+    [
+     "rp-accessibility",
+     "Menos deslumbramiento y más contraste en Foundry, para baja visión, fotofobia y retinosis pigmentaria."
     ]
    ]
   },
@@ -201,6 +229,14 @@
     [
      "grimwild-es",
      "Grimwild: interfaz, compendios, creación guiada, herramientas de DJ y accesibilidad."
+    ],
+    [
+     "mr-mausritter-es",
+     "Mausritter: interfaz en español, equipo ilustrado, inventario en lista y combate automatizado."
+    ],
+    [
+     "translation-spanish-daggerheart",
+     "Daggerheart: interfaz, catorce compendios y contenido de las fichas, para Foundry 13."
     ]
    ]
   }
@@ -232,7 +268,8 @@
   "grimwild-es",
   "mr-mothership-es",
   "mr-litm-es",
-  "mr-kit-desguazador"
+  "mr-kit-desguazador",
+  "mr-mausritter-es"
  ],
  "nombres": {
   "mr-kit-desguazador": "MR · Kit del Desguazador",
@@ -258,7 +295,7 @@
   "Sensa_Fine": "Sensa Fine",
   "los-abuelos-de-la-justicia": "Los Abuelos de la Justicia",
   "mr-token-stage": "MR Token Stage",
-  "mr-telegram": "M.R. Telegram",
+  "mr-telegram": "MR · Telegram",
   "mr-la-ultima-emision": "MR · La Última Emisión",
   "mr-tahures": "MR · Tahúres",
   "mr-pizarra": "MR · Pizarra",
@@ -274,16 +311,26 @@
   "mr-wages-of-sin": "MR · Wages of Sin",
   "mr-wicked-ones-es": "MR · Wicked Ones",
   "mr-chronicle": "MR · Chronicle",
-  "mr-5e-to-litm": "MR · 5e a LitM"
+  "mr-5e-to-litm": "MR · 5e a LitM",
+  "mr-puertas-de-nadie": "MR · Las puertas de nadie",
+  "mr-esclusas-de-nadie": "MR · Esclusas de nadie",
+  "mr-kill-mice": "MR · Kill Mice",
+  "mr-reservoir-mice": "MR · Reservoir Mice",
+  "mr-requeson-waterdeep": "MR · Requesón en Waterdeep",
+  "mr-ol-attack": "MR · OL Attack",
+  "rp-accessibility": "RP Accessibility",
+  "mr-mausritter-es": "Mausritter ES",
+  "translation-spanish-daggerheart": "Daggerheart ES",
+  "mr-agua-va": "MR · ¡Agua Va!"
  },
  "novedades": [
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-23",
    "repo": "mr-direccion",
-   "titulo": "MR- Dirección 0.16 · Ánimos de las figuras",
-   "texto": "El máster prepara variantes de cada personaje (asustado, en combate, investigando, herido, alegre…) y cada jugador cambia la suya con un clic desde el menú del token. Cada escena puede poner un ánimo a todos al mostrarla, y la figura conserva los pies y la altura aunque cambie de imagen.",
-   "imagen": "novedades/mr-direccion-animos.gif",
-   "enlace": "https://github.com/ManuRomera/mr-direccion/releases/tag/v0.16.0"
+   "titulo": "MR- Dirección 0.19 · Motivos en divisiones",
+   "texto": "Los motivos musicales se reparten en divisiones propias (combate, atmósfera, momentos clave… lo que pida tu partida). Se crean, se ordenan y se pliegan desde el menú de la barra, arrastrando, sin salir de la escena.",
+   "imagen": "novedades/mr-direccion-divisiones.webp",
+   "enlace": "https://github.com/ManuRomera/mr-direccion/releases/tag/v0.19.0"
   }
  ]
 }
