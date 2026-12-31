@@ -30,7 +30,7 @@
   Diez aventuras completas 5E, niveles 1–19, en español e inglés. Libro, módulo, escenas, personajes y MR Dirección.<br>
   Ten complete adventures for Foundry VTT. One-time purchases, no subscription.<br>
   <a href="https://www.patreon.com/cw/mrreadytoplay/shop"><img src="https://img.shields.io/badge/MR_Ready_to_Play-TIENDA_%7C_SHOP-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Visitar tienda / Browse shop"></a>
-  <a href="https://www.patreon.com/c/mrreadytoplay"><b>Sigue gratis / Follow free</b></a><br>
+  <a href="https://www.patreon.com/c/mrreadytoplay"><b>Sigue gratis / Follow free</b></a> &nbsp;·&nbsp; <a href="https://mr-ready-to-play.mixedboat11.chatgpt.site"><b>Catálogo bilingüe / Bilingual catalogue</b></a> &nbsp;·&nbsp; <a href="https://www.tiktok.com/@mr.ready.to.play"><b>TikTok</b></a><br>
   <sub>MR Dirección sigue siendo gratuito. Aventuras independientes con asistencia de IA, sin afiliación oficial.</sub>
 </p>
 
