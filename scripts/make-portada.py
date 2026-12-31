@@ -65,6 +65,15 @@ out = f'''<p align="center">
 </p>
 
 <p align="center">
+  <strong>🎲 MR · Ready to Play — Abre Foundry. Empieza la aventura.</strong><br>
+  Diez aventuras completas 5E, niveles 1–19, en español e inglés. Libro, módulo, escenas, personajes y MR Dirección.<br>
+  Ten complete adventures for Foundry VTT. One-time purchases, no subscription.<br>
+  <a href="https://www.patreon.com/cw/mrreadytoplay/shop"><img src="https://img.shields.io/badge/MR_Ready_to_Play-TIENDA_%7C_SHOP-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Visitar tienda / Browse shop"></a>
+  <a href="https://www.patreon.com/c/mrreadytoplay"><b>Sigue gratis / Follow free</b></a><br>
+  <sub>MR Dirección sigue siendo gratuito. Aventuras independientes con asistencia de IA, sin afiliación oficial.</sub>
+</p>
+
+<p align="center">
 {nav}
 </p>
 
@@ -137,6 +146,7 @@ footer{{border-top:1px solid #353640;margin-top:60px;padding:26px 0 45px;color:v
 <header><strong>MR · MANU ROMERA</strong><nav><a href="https://github.com/ManuRomera">GitHub</a></nav></header>
 <main>
 <div class="hero"><div><small>Sistemas · aventuras · herramientas · traducciones</small><h1>Proyectos de rol</h1><p>Las herramientas y mundos que voy creando para nuestras mesas de Foundry VTT. Entra en cada proyecto para conocerlo y llegar a su descarga e instalación.</p></div></div>
+<section id="ready-to-play" style="--a:#d6af76"><div class="sh"><h2>MR · Ready to Play</h2><p>Menos preparación. Más partida. / Less prep. More play.</p></div><div class="news"><a class="new" href="https://www.patreon.com/cw/mrreadytoplay/shop"><img src="{RAW}banner.png" alt="MR Ready to Play" loading="lazy"><div><small>5E 2024 · Foundry VTT · ES / EN</small><h3>Diez aventuras completas, listas para dirigir.</h3><p>Libros, escenas ilustradas, mapas, fichas, ayudas y diseño sonoro conectados a MR Dirección. Desde 6,90 € por aventura; compra única. Ten bilingual adventures, one-time purchase. Independent, AI-assisted creations.</p><span>Visitar tienda / Browse shop ↗</span></div></a></div><p><a href="https://www.patreon.com/c/mrreadytoplay">Sigue gratis en Patreon / Follow free on Patreon</a> · <a href="https://github.com/ManuRomera/mr-direccion">MR Dirección gratis</a></p></section>
 <img class="panel" src="{RAW}badges/resumen.svg" alt="Resumen de descargas" loading="lazy">
 {nov_html}<nav class="chips" aria-label="Categorías">{chips}</nav>
 {secs}

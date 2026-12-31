@@ -26,6 +26,15 @@
 </p>
 
 <p align="center">
+  <strong>🎲 MR · Ready to Play — Abre Foundry. Empieza la aventura.</strong><br>
+  Diez aventuras completas 5E, niveles 1–19, en español e inglés. Libro, módulo, escenas, personajes y MR Dirección.<br>
+  Ten complete adventures for Foundry VTT. One-time purchases, no subscription.<br>
+  <a href="https://www.patreon.com/cw/mrreadytoplay/shop"><img src="https://img.shields.io/badge/MR_Ready_to_Play-TIENDA_%7C_SHOP-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Visitar tienda / Browse shop"></a>
+  <a href="https://www.patreon.com/c/mrreadytoplay"><b>Sigue gratis / Follow free</b></a><br>
+  <sub>MR Dirección sigue siendo gratuito. Aventuras independientes con asistencia de IA, sin afiliación oficial.</sub>
+</p>
+
+<p align="center">
 <a href="#sistemas"><img src="https://img.shields.io/badge/Sistemas-16-d6af76?style=for-the-badge&labelColor=1a1f2b" alt="Sistemas"></a> <a href="#aventuras"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_aventura-13-b5484f?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de aventura"></a> <a href="#herramientas"><img src="https://img.shields.io/badge/M%C3%B3dulos_de_herramientas-16-3fb0ac?style=for-the-badge&labelColor=1a1f2b" alt="Módulos de herramientas"></a> <a href="#traducciones"><img src="https://img.shields.io/badge/Traducciones-5-7fbf8a?style=for-the-badge&labelColor=1a1f2b" alt="Traducciones"></a>
 </p>
 
