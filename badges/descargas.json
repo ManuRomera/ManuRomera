@@ -11,7 +11,7 @@
   "con_archivos": true,
   "descargas": 49
  },
- "_total": 4072,
+ "_total": 3918,
  "brindlewood-bay-foundry": {
   "con_archivos": true,
   "descargas": 118
@@ -22,7 +22,7 @@
  },
  "cuervos-de-asgard-mc": {
   "con_archivos": true,
-  "descargas": 179
+  "descargas": 181
  },
  "eterno-azul-foundry": {
   "con_archivos": true,
@@ -38,7 +38,7 @@
  },
  "imserso-to-the-limit": {
   "con_archivos": true,
-  "descargas": 115
+  "descargas": 119
  },
  "los-abuelos-de-la-justicia": {
   "con_archivos": false,
@@ -60,25 +60,13 @@
   "con_archivos": true,
   "descargas": 62
  },
- "mr-ballena-cielo": {
-  "con_archivos": true,
-  "descargas": 16
- },
  "mr-bruja": {
   "con_archivos": true,
   "descargas": 39
  },
- "mr-censo-tormenta": {
-  "con_archivos": true,
-  "descargas": 16
- },
  "mr-chronicle": {
   "con_archivos": true,
   "descargas": 52
- },
- "mr-crimen-sala-vacia": {
-  "con_archivos": true,
-  "descargas": 16
  },
  "mr-cuentos-de-animas": {
   "con_archivos": true,
@@ -100,22 +88,6 @@
   "con_archivos": true,
   "descargas": 78
  },
- "mr-estacion-monstruos": {
-  "con_archivos": true,
-  "descargas": 16
- },
- "mr-faro": {
-  "con_archivos": true,
-  "descargas": 18
- },
- "mr-guerra-futura": {
-  "con_archivos": true,
-  "descargas": 16
- },
- "mr-jardin-cristal-negro": {
-  "con_archivos": true,
-  "descargas": 16
- },
  "mr-kill-mice": {
   "con_archivos": true,
   "descargas": 34
@@ -131,10 +103,6 @@
  "mr-litm-es": {
   "con_archivos": true,
   "descargas": 9
- },
- "mr-marea": {
-  "con_archivos": true,
-  "descargas": 18
  },
  "mr-mausritter-es": {
   "con_archivos": true,
@@ -152,10 +120,6 @@
   "con_archivos": true,
   "descargas": 71
  },
- "mr-nieve": {
-  "con_archivos": true,
-  "descargas": 16
- },
  "mr-nosotras-las-brujas": {
   "con_archivos": true,
   "descargas": 76
@@ -171,6 +135,10 @@
  "mr-puertas-de-nadie": {
   "con_archivos": true,
   "descargas": 70
+ },
+ "mr-ratefoul-eight": {
+  "con_archivos": true,
+  "descargas": 0
  },
  "mr-reinado-del-terror": {
   "con_archivos": true,
@@ -195,10 +163,6 @@
  "mr-story-night": {
   "con_archivos": true,
   "descargas": 85
- },
- "mr-subasta-de-las-sombras": {
-  "con_archivos": true,
-  "descargas": 16
  },
  "mr-tahures": {
   "con_archivos": true,
@@ -270,6 +234,6 @@
  },
  "ysystem3-srd": {
   "con_archivos": true,
-  "descargas": 495
+  "descargas": 499
  }
 }
